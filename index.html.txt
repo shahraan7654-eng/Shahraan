@@ -1,0 +1,10 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <title>Sheru Live Test</title>
+</head>
+<body style="background:black;color:lime;text-align:center;">
+  <h1>🔥 Sheru Website is LIVE 🔥</h1>
+  <p>If you see this, GitHub Pages is working.</p>
+</body>
+</html>
